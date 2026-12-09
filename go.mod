@@ -8,7 +8,7 @@ require (
 	github.com/mdempsky/unconvert v0.0.0-20261020133855-975dd2843474
 	github.com/nmiyake/pkg/gofiles v1.2.0
 	github.com/palantir/amalgomate v1.64.0
-	github.com/palantir/godel/v2 v2.209.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/okgo v1.78.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/pkg/errors v0.9.1
@@ -37,7 +37,7 @@ require (
 	github.com/nmiyake/pkg/dirs v1.1.0 // indirect
 	github.com/nmiyake/pkg/errorstringer v1.1.0 // indirect
 	github.com/nwaples/rardecode v1.1.3 // indirect
-	github.com/palantir/pkg v1.4.0 // indirect
+	github.com/palantir/pkg v1.5.0 // indirect
 	github.com/palantir/pkg/gotoolchain v0.1.0 // indirect
 	github.com/palantir/pkg/matcher v1.3.0 // indirect
 	github.com/palantir/pkg/pkgpath v1.4.0 // indirect
